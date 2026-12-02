@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "cv-alternance-commerce",
+    "kind": "cv",
+    "title": "Exemple de CV pour une alternance en commerce",
+    "target": "un étudiant qui cherche une alternance en commerce, vente ou négociation (BTS NDRC, MCO, Bachelor commerce)",
+    "headline": "Alternance Négociation et Relation Client — BTS NDRC, rentrée 2027",
+    "accroche": "Étudiant motivé par la vente terrain, à l'aise au contact des clients grâce à deux saisons en magasin. Je recherche une alternance de 2 ans pour développer un portefeuille clients et atteindre des objectifs commerciaux.",
+    "skills": [
+      "Prospection téléphonique et terrain",
+      "Conseil et argumentation client",
+      "Encaissement et gestion de caisse",
+      "Suivi des ventes sur Excel",
+      "Aisance à l'oral"
+    ],
+    "experience": [
+      "Vendeur saisonnier en magasin de sport : accueil, conseil et vente de chaussures techniques",
+      "Participation aux inventaires et à la mise en rayon des nouvelles collections",
+      "Mise en avant des offres du moment auprès des clients en caisse"
+    ],
+    "mistakes": [
+      "Écrire « dynamique et motivé » sans exemple concret",
+      "Oublier les chiffres : nombre de clients, panier moyen, objectifs",
+      "Mettre la photo d'une soirée au lieu d'une photo neutre"
+    ],
+    "tip": "En commerce, le recruteur veut voir que tu sais vendre. Chaque expérience doit montrer un contact client ou un résultat, même pour un job d'été."
+  },
+  {
+    "slug": "lettre-motivation-alternance",
+    "kind": "lettre",
+    "title": "Lettre de motivation pour une alternance : exemple et structure",
+    "target": "un étudiant qui postule à une alternance, quel que soit le secteur",
+    "opening": "Votre entreprise recrute un(e) alternant(e) en [poste] pour la rentrée 2027. Ce qui m'attire chez vous, c'est [un fait précis sur l'entreprise : un produit, un projet, une valeur].",
+    "body": "Actuellement en [formation] à [école], j'ai déjà [expérience ou projet en lien avec le poste]. Cela m'a appris à [compétence 1] et à [compétence 2], deux qualités utiles pour [mission citée dans l'annonce].",
+    "closing": "Mon rythme d'alternance est de [rythme]. Je serais ravi(e) d'échanger avec vous lors d'un entretien pour vous montrer ce que je peux apporter à votre équipe.",
+    "mistakes": [
+      "Commencer par « Je me permets de vous adresser ma candidature »",
+      "Parler uniquement de ce que l'alternance va t'apporter à toi",
+      "Oublier d'indiquer ton rythme d'alternance et ta date de début"
+    ],
+    "tip": "Une bonne lettre d'alternance tient en 3 paragraphes : l'entreprise (vous), ce que tu sais faire (moi), ce que vous allez construire ensemble (nous)."
+  },
+  {
+    "slug": "cv-etudiant-sans-experience",
+    "kind": "cv",
+    "title": "CV étudiant sans expérience : exemple qui donne envie",
+    "target": "un étudiant ou lycéen qui n'a encore jamais travaillé",
+    "headline": "Étudiant en 1re année de licence — recherche job étudiant le week-end",
+    "accroche": "Étudiant sérieux et ponctuel, habitué au travail en équipe grâce au sport en club. Disponible le week-end et pendant les vacances scolaires.",
+    "skills": [
+      "Travail en équipe (sport collectif en club)",
+      "Ponctualité et assiduité",
+      "Pack Office et Google Docs",
+      "Réseaux sociaux (Instagram, TikTok)",
+      "Anglais niveau scolaire"
+    ],
+    "experience": [
+      "Projet de groupe à la fac : organisation d'un exposé à 4, répartition des tâches et présentation orale",
+      "Bénévolat lors d'un tournoi sportif : accueil du public et tenue de la buvette",
+      "Babysitting régulier pour deux familles du quartier"
+    ],
+    "mistakes": [
+      "Laisser une section « Expériences » vide au lieu de valoriser projets et bénévolat",
+      "Lister des qualités sans preuve",
+      "Faire un CV de 2 pages pour remplir"
+    ],
+    "tip": "Sans expérience pro, tout compte : projets scolaires, sport, bénévolat, babysitting. Présente-les comme de vraies expériences, avec ce que tu as fait concrètement."
+  },
+  {
+    "slug": "cv-stage-bts",
+    "kind": "cv",
+    "title": "CV pour un stage de BTS : exemple concret",
+    "target": "un étudiant en BTS qui cherche son stage de 1re ou 2e année",
+    "headline": "Stage de 8 semaines — BTS Management Commercial Opérationnel",
+    "accroche": "Étudiant en BTS MCO, intéressé par la gestion d'un point de vente et l'animation commerciale. Disponible pour un stage de 8 semaines à partir de mai.",
+    "skills": [
+      "Merchandising et mise en rayon",
+      "Accueil et fidélisation client",
+      "Lecture d'indicateurs de vente",
+      "Excel (tableaux, formules simples)",
+      "Organisation"
+    ],
+    "experience": [
+      "Équipier polyvalent en restauration rapide : prise de commande, caisse, préparation",
+      "Projet BTS : analyse des ventes d'un rayon et propositions d'amélioration",
+      "Animation d'un stand lors des portes ouvertes de l'école"
+    ],
+    "mistakes": [
+      "Ne pas indiquer les dates et la durée exactes du stage",
+      "Oublier le nom complet du BTS",
+      "Envoyer le même CV à un magasin et à une banque"
+    ],
+    "tip": "Pour un stage de BTS, mets les dates du stage dès le titre : le recruteur sait tout de suite si tu es disponible au bon moment."
+  },
+  {
+    "slug": "lettre-motivation-stage",
+    "kind": "lettre",
+    "title": "Lettre de motivation pour un stage : exemple simple",
+    "target": "un étudiant qui cherche un stage court ou long",
+    "opening": "Étudiant(e) en [formation], je recherche un stage de [durée] à partir du [date]. Votre [service / entreprise] m'intéresse particulièrement parce que [raison précise et sincère].",
+    "body": "Pendant mes études, j'ai [projet, cours ou expérience en lien avec le stage]. J'ai ainsi développé [compétence], que je souhaite mettre en pratique sur des missions comme [mission de l'offre].",
+    "closing": "Curieux(se) et impliqué(e), je suis prêt(e) à apprendre rapidement auprès de votre équipe. Je reste disponible pour un entretien à votre convenance.",
+    "mistakes": [
+      "Envoyer une lettre sans nom d'entreprise (« Madame, Monsieur » partout et rien de personnalisé)",
+      "Recopier ton CV phrase par phrase",
+      "Dépasser une page"
+    ],
+    "tip": "Pour un stage, le recruteur sait que tu débutes. Ce qu'il cherche : de la curiosité, du sérieux et une vraie raison d'avoir choisi son entreprise."
+  },
+  {
+    "slug": "cv-job-etudiant-restauration",
+    "kind": "cv",
+    "title": "CV pour un job étudiant en restauration (fast-food, restaurant)",
+    "target": "un étudiant qui postule en restauration rapide, restaurant ou café",
+    "headline": "Équipier polyvalent — disponible soirs et week-ends",
+    "accroche": "Étudiant dynamique, habitué au rythme soutenu et au travail en équipe. Disponible les soirs de semaine et tout le week-end.",
+    "skills": [
+      "Prise de commande et encaissement",
+      "Respect des règles d'hygiène",
+      "Travail en équipe sous pression",
+      "Gestion du rush",
+      "Amabilité avec la clientèle"
+    ],
+    "experience": [
+      "Aide en cuisine lors d'événements familiaux et associatifs",
+      "Bénévolat à la buvette du club de sport : service et caisse",
+      "Stage d'observation en 3e dans une boulangerie"
+    ],
+    "mistakes": [
+      "Oublier tes disponibilités précises",
+      "Ne pas mentionner que tu es à l'aise avec la caisse",
+      "Mettre un mail fantaisiste"
+    ],
+    "tip": "En restauration, tes disponibilités valent autant que ton expérience. Mets-les en haut du CV, juste sous ton nom."
+  },
+  {
+    "slug": "cv-alternance-informatique",
+    "kind": "cv",
+    "title": "CV pour une alternance en informatique ou développement web",
+    "target": "un étudiant qui cherche une alternance en développement, réseau ou support informatique",
+    "headline": "Alternance Développeur Web — Bachelor Informatique, rentrée 2027",
+    "accroche": "Passionné de développement web, je code des projets personnels en JavaScript depuis deux ans. Je recherche une alternance pour travailler sur des projets réels en équipe.",
+    "skills": [
+      "HTML, CSS, JavaScript",
+      "Node.js (bases)",
+      "Git et GitHub",
+      "Résolution de problèmes",
+      "Documentation technique en anglais"
+    ],
+    "experience": [
+      "Projet personnel : site vitrine pour un club de sport, mis en ligne",
+      "Projet de groupe : application de gestion de tâches en équipe de 3 avec Git",
+      "Aide informatique bénévole pour l'entourage (installation, dépannage)"
+    ],
+    "mistakes": [
+      "Lister 15 langages sans projet pour les prouver",
+      "Oublier le lien vers ton GitHub ou ton portfolio",
+      "Mettre des barres de niveau (« JavaScript 80 % ») qui ne veulent rien dire"
+    ],
+    "tip": "En informatique, un lien GitHub avec 2 ou 3 projets propres vaut plus qu'une longue liste de compétences."
+  },
+  {
+    "slug": "lettre-motivation-job-etudiant",
+    "kind": "lettre",
+    "title": "Lettre de motivation pour un job étudiant : exemple court",
+    "target": "un étudiant qui postule à un job à temps partiel",
+    "opening": "Étudiant(e) en [formation], je souhaite rejoindre votre équipe pour un emploi à temps partiel. Je suis client(e) de [enseigne] et j'apprécie [ce que tu aimes chez eux].",
+    "body": "Je suis disponible [jours et horaires]. Grâce à [sport, bénévolat, projet], j'ai appris à travailler en équipe et à rester efficace dans les moments de rush.",
+    "closing": "Je serais heureux(se) de vous rencontrer pour un essai ou un entretien. Merci pour votre attention.",
+    "mistakes": [
+      "Écrire une lettre d'une page entière pour un job à mi-temps",
+      "Ne pas donner tes disponibilités",
+      "Utiliser un modèle trouvé en ligne sans le modifier"
+    ],
+    "tip": "Pour un job étudiant, la lettre doit être courte : 5 à 8 lignes suffisent, avec tes disponibilités bien visibles."
+  },
+  {
+    "slug": "cv-alternance-marketing-digital",
+    "kind": "cv",
+    "title": "CV pour une alternance en marketing digital ou communication",
+    "target": "un étudiant qui cherche une alternance en marketing, réseaux sociaux ou communication",
+    "headline": "Alternance Chargé(e) de communication digitale — rentrée 2027",
+    "accroche": "Créatif et à l'aise avec les réseaux sociaux, je crée du contenu régulièrement et je suis les tendances de près. Je recherche une alternance pour développer la présence en ligne d'une marque.",
+    "skills": [
+      "Création de contenu (Canva, CapCut)",
+      "Instagram, TikTok, LinkedIn",
+      "Rédaction de posts",
+      "Lecture des statistiques d'audience",
+      "Veille des tendances"
+    ],
+    "experience": [
+      "Gestion du compte Instagram d'une association étudiante",
+      "Création de vidéos courtes sur un compte personnel avec une communauté d'abonnés",
+      "Réalisation d'affiches pour un événement de l'école"
+    ],
+    "mistakes": [
+      "Dire « passionné par les réseaux sociaux » sans montrer un compte ou un résultat",
+      "Oublier un lien vers tes créations",
+      "Un CV sans aucune touche visuelle pour un poste créatif"
+    ],
+    "tip": "En marketing digital, montre des résultats : nombre d'abonnés gagnés, vues, engagement. Même sur un compte perso, ça compte."
+  },
+  {
+    "slug": "cv-premier-emploi",
+    "kind": "cv",
+    "title": "CV pour un premier emploi après les études",
+    "target": "un jeune diplômé qui cherche son premier CDI ou CDD",
+    "headline": "Assistant(e) administratif(ve) — jeune diplômé(e), disponible immédiatement",
+    "accroche": "Jeune diplômé(e) rigoureux(se), formé(e) en alternance à la gestion administrative. Disponible immédiatement pour un poste en CDI ou CDD.",
+    "skills": [
+      "Gestion de dossiers et classement",
+      "Accueil téléphonique",
+      "Excel et Word",
+      "Rédaction de courriers",
+      "Organisation de plannings"
+    ],
+    "experience": [
+      "Alternance de 2 ans : saisie de factures, relances clients, préparation de réunions",
+      "Stage de 6 semaines en agence : accueil et standard téléphonique",
+      "Job étudiant en grande surface pendant les études"
+    ],
+    "mistakes": [
+      "Garder la section « Formation » en premier alors que tu as une vraie alternance à mettre en avant",
+      "Oublier « disponible immédiatement »",
+      "Laisser des fautes d'orthographe"
+    ],
+    "tip": "Après une alternance, mets tes expériences avant ta formation : c'est ton atout principal face aux autres jeunes diplômés."
+  },
+  {
+    "slug": "lettre-motivation-bts",
+    "kind": "lettre",
+    "title": "Lettre de motivation pour un BTS en alternance",
+    "target": "un lycéen ou étudiant qui postule à un BTS en alternance auprès d'une entreprise",
+    "opening": "Admis(e) en BTS [spécialité] à [école] pour la rentrée 2027, je recherche une entreprise d'accueil pour mon alternance. [Entreprise] m'intéresse car [raison précise].",
+    "body": "Pendant [stage, job ou projet], j'ai découvert [compétence liée au BTS]. Je souhaite maintenant progresser sur des missions concrètes comme [mission de l'offre], tout en suivant ma formation.",
+    "closing": "Mon rythme est de [rythme école / entreprise]. Je serais ravi(e) de vous présenter ma motivation lors d'un entretien.",
+    "mistakes": [
+      "Ne pas préciser que tu es déjà admis(e) (ou en cours d'admission) dans l'école",
+      "Parler du BTS sans parler de l'entreprise",
+      "Oublier le rythme d'alternance"
+    ],
+    "tip": "Les entreprises aiment savoir que ton école est déjà trouvée : précise-le dès la première phrase."
+  },
+  {
+    "slug": "cv-alternance-rh",
+    "kind": "cv",
+    "title": "CV pour une alternance en ressources humaines",
+    "target": "un étudiant qui cherche une alternance en RH, recrutement ou paie",
+    "headline": "Alternance Assistant(e) RH — Licence pro RH, rentrée 2027",
+    "accroche": "Étudiant(e) en ressources humaines, attiré(e) par le recrutement et l'intégration des nouveaux salariés. Discret(e) et organisé(e), je recherche une alternance de 1 an.",
+    "skills": [
+      "Rédaction d'offres d'emploi",
+      "Tri de candidatures",
+      "Organisation d'entretiens",
+      "Confidentialité",
+      "Excel et outils bureautiques"
+    ],
+    "experience": [
+      "Stage en agence d'intérim : accueil des candidats et mise à jour des dossiers",
+      "Organisation de la journée d'intégration des nouveaux étudiants de l'école",
+      "Job étudiant en accueil : orientation du public et prise de rendez-vous"
+    ],
+    "mistakes": [
+      "Ne pas montrer ta discrétion et ta rigueur avec un exemple",
+      "Un CV mal aligné (en RH, la forme compte)",
+      "Oublier tes outils"
+    ],
+    "tip": "En RH, ton CV est jugé par des gens qui en lisent toute la journée : soigne la mise en page et la clarté avant tout."
+  },
+  {
+    "slug": "cv-parcoursup-lycee",
+    "kind": "cv",
+    "title": "CV de lycéen : exemple pour un premier job ou un stage",
+    "target": "un lycéen qui cherche un job d'été, un stage ou une première expérience",
+    "headline": "Lycéen en terminale — recherche job d'été (juillet-août)",
+    "accroche": "Lycéen motivé et fiable, je recherche un premier job pour l'été. Sérieux, souriant et prêt à apprendre vite.",
+    "skills": [
+      "Ponctualité",
+      "Travail en équipe",
+      "Politesse et sens du contact",
+      "Outils bureautiques de base",
+      "Permis en cours (si c'est le cas)"
+    ],
+    "experience": [
+      "Stage d'observation de 3e",
+      "Délégué de classe : représentation des élèves lors des conseils",
+      "Sport en club ou activité régulière"
+    ],
+    "mistakes": [
+      "Penser qu'on ne peut rien mettre sur un CV de lycéen",
+      "Mettre ses notes au lieu de ses qualités",
+      "Oublier ses dates de disponibilité"
+    ],
+    "tip": "Pour un premier CV, sois honnête sur ton âge et ton niveau : les recruteurs de jobs d'été cherchent surtout quelqu'un de fiable."
+  },
+  {
+    "slug": "lettre-motivation-sans-experience",
+    "kind": "lettre",
+    "title": "Lettre de motivation sans expérience : comment faire",
+    "target": "quelqu'un qui postule sans expérience professionnelle",
+    "opening": "Votre offre de [poste] a retenu toute mon attention. Je n'ai pas encore d'expérience dans ce domaine, mais [ce qui te rapproche du poste : un projet, une passion, une formation].",
+    "body": "À travers [activité concrète], j'ai appris à [qualité démontrée]. Par exemple, [situation précise où tu as utilisé cette qualité].",
+    "closing": "Je suis prêt(e) à m'investir pleinement et à apprendre auprès de votre équipe. Je serais ravi(e) d'en discuter avec vous lors d'un entretien.",
+    "mistakes": [
+      "S'excuser de ne pas avoir d'expérience",
+      "Rester vague (« je suis motivé ») sans exemple",
+      "Oublier de citer l'entreprise"
+    ],
+    "tip": "Sans expérience, ne t'excuse pas : montre une situation précise où tu as fait preuve de la qualité demandée dans l'offre."
+  },
+  {
+    "slug": "cv-alternance-comptabilite",
+    "kind": "cv",
+    "title": "CV pour une alternance en comptabilité ou gestion",
+    "target": "un étudiant qui cherche une alternance en comptabilité, gestion ou finance",
+    "headline": "Alternance Assistant(e) comptable — BTS CG, rentrée 2027",
+    "accroche": "Étudiant(e) rigoureux(se) en BTS Comptabilité et Gestion, à l'aise avec les chiffres et Excel. Je recherche une alternance en cabinet ou en entreprise.",
+    "skills": [
+      "Saisie comptable",
+      "Rapprochement bancaire (notions)",
+      "Excel : formules et tableaux croisés",
+      "Rigueur et précision",
+      "Respect des délais"
+    ],
+    "experience": [
+      "Projet BTS : tenue de la comptabilité d'une entreprise fictive sur un trimestre",
+      "Trésorier d'une association étudiante : suivi des dépenses et recettes",
+      "Job étudiant en caisse : comptage et clôture de caisse"
+    ],
+    "mistakes": [
+      "Une faute ou un chiffre faux sur le CV d'un futur comptable",
+      "Ne pas citer les logiciels utilisés en cours",
+      "Oublier ton rôle de trésorier ou toute gestion d'argent"
+    ],
+    "tip": "En comptabilité, la moindre erreur sur ton CV se remarque. Relis-le deux fois, et fais-le relire."
+  },
+  {
+    "slug": "cv-vente-pret-a-porter",
+    "kind": "cv",
+    "title": "CV pour un poste de vendeur en prêt-à-porter",
+    "target": "un étudiant ou jeune qui postule comme vendeur en boutique de vêtements",
+    "headline": "Conseiller(ère) de vente — prêt-à-porter, temps partiel",
+    "accroche": "Passionné(e) de mode, je suis les nouvelles collections et j'aime conseiller. Je recherche un poste de vendeur en temps partiel ou pour les fêtes.",
+    "skills": [
+      "Conseil personnalisé",
+      "Mise en valeur des produits",
+      "Gestion des cabines et de la réserve",
+      "Encaissement",
+      "Sens du style"
+    ],
+    "experience": [
+      "Renfort de fin d'année en boutique : accueil, conseil et rangement",
+      "Création de tenues et de contenus mode sur les réseaux",
+      "Bénévolat lors d'une vente solidaire de vêtements"
+    ],
+    "mistakes": [
+      "Ne pas montrer ton intérêt pour la marque visée",
+      "Oublier tes disponibilités pour les soldes et les fêtes",
+      "Un CV trop chargé visuellement"
+    ],
+    "tip": "En prêt-à-porter, montre que tu connais la marque : cite un produit ou une collection que tu aimes dans ta lettre ou ton accroche."
+  },
+  {
+    "slug": "lettre-motivation-vendeur",
+    "kind": "lettre",
+    "title": "Lettre de motivation pour un poste de vendeur",
+    "target": "quelqu'un qui postule en vente en magasin",
+    "opening": "Client(e) régulier(ère) de votre magasin de [ville], j'apprécie [l'accueil, les produits, l'ambiance]. C'est pourquoi je souhaite rejoindre votre équipe de vente.",
+    "body": "Lors de [expérience de vente ou de contact client], j'ai appris à écouter les besoins des clients et à les conseiller. J'aime [ce qui te plaît dans la vente].",
+    "closing": "Disponible [disponibilités], je serais ravi(e) de vous rencontrer pour échanger sur ce poste.",
+    "mistakes": [
+      "Une lettre impersonnelle qui pourrait aller à n'importe quel magasin",
+      "Ne jamais parler des clients",
+      "Oublier tes disponibilités"
+    ],
+    "tip": "En vente, montre que tu aimes le contact client : c'est la qualité numéro un que cherchent les managers de magasin."
+  }
+]
